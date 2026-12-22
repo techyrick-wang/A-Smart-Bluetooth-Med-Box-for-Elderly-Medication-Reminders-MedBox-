@@ -8,11 +8,5 @@ asdasd
 asdassa
 asdasdassdfsdfsdf
 dfsdfs
-sdfsdfsd
-sdfdsf
-sdfsdfsfdfs
-dssdfsdfsdfs
-sdfsdfsdf
-sdfsdfsdsddfs
 sdfsdf
 sdfsdfsdf
