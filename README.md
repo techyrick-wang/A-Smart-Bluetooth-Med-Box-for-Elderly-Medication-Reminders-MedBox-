@@ -6,7 +6,3 @@ Test ST7789
 asdasd
 asdasd
 asdassa
-asdasdassdfsdfsdf
-dfsdfs
-sdfsdf
-sdfsdfsdf
