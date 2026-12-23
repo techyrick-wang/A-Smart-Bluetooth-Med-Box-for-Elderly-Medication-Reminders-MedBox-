@@ -6,9 +6,5 @@ Test ST7789
 asdasd
 sdfs
 sdfsd
-ihuihuui
-
-
-
-
+ihuihuu
 yuiyuiyuiy
